@@ -1,9 +1,10 @@
 name: 간호 관리직 공고 갱신 (사람인·널스잡)
 
-# 하루 한 번, 한국 시간 새벽 5시(UTC 20:00)에 수집한다. (무료 한도 보호 — 자주 돌리지 않는다)
+# 하루 한 번, 한국 시간 새벽 5시 정각: Vercel Cron(api/trigger.js)이 workflow_dispatch 로 깨운다.
+# 아래 schedule 은 예비용(KST 06:30) — 그날 이미 수집했으면 아무것도 하지 않는다. (GitHub 예약은 몇 시간씩 밀릴 수 있음)
 on:
   schedule:
-    - cron: "0 20 * * *"
+    - cron: "30 21 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -23,11 +24,24 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: 오늘 이미 수집했으면 건너뛰기 (예비 schedule 전용)
+        id: check
+        run: |
+          today=$(TZ=Asia/Seoul date +%F)
+          last=$(python3 -c "import json;print(json.load(open('data/jobs.json')).get('updated','')[:10])" 2>/dev/null || echo "")
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$last" = "$today" ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"; echo "오늘($today) 이미 수집됨 → 건너뜀"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: actions/setup-python@v5
+        if: steps.check.outputs.skip != 'true'
         with:
           python-version: "3.12"
 
       - name: 공고 수집
+        if: steps.check.outputs.skip != 'true'
         env:
           KAKAO_REST_KEY: ${{ secrets.KAKAO_REST_KEY }}
           NJ_PROXY_URL: ${{ secrets.NJ_PROXY_URL }}
@@ -35,7 +49,7 @@ jobs:
         run: python scripts/fetch_jobs.py
 
       - name: 변경 사항 커밋
-        if: always()
+        if: always() && steps.check.outputs.skip != 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
