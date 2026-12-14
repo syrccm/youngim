@@ -181,10 +181,13 @@ def main():
         raise SystemExit("파싱 결과가 0건입니다. 사람인 마크업 변경 여부를 확인하세요.")
 
     # 널스잡 (Cloudflare 프록시 경유). 실패해도 사람인 결과는 유지한다.
+    nj = []
     try:
-        nj = nursejob.collect(KEYWORDS)
+        nj = nursejob.collect_local(KEYWORDS)       # 집 PC가 받아 둔 원본 우선
+        if not nj:
+            nj = nursejob.collect(KEYWORDS)         # 없으면 Vercel 프록시 시도
     except Exception as e:  # noqa
-        print(f"널스잡 수집 실패: {e}", file=sys.stderr); nj = []
+        print(f"널스잡 수집 실패: {e}", file=sys.stderr); nj = nj or []
     print(f"[널스잡] {len(nj)} unique items")
     fetched += nj
 
