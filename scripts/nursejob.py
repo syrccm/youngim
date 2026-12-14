@@ -1,10 +1,12 @@
-"""널스잡(nursejob.co.kr) 검색 결과 수집 (Vercel 서울 프록시 경유).
+"""널스잡(nursejob.co.kr) 검색 결과 수집.
 
-해외(GitHub Actions)에서는 널스잡 접속이 불안정하므로 Vercel 서울 리전 프록시(api/proxy.js)를 거친다.
-환경변수 NJ_PROXY_URL / NJ_PROXY_KEY 가 없으면 널스잡 수집을 건너뛴다.
+1순위: 집 PC가 매일 새벽 받아 커밋한 원본 HTML(data/nursejob_raw, scripts/nursejob_local.ps1) — 널스잡이 클라우드 IP를 막아도 동작.
+2순위: Vercel 서울 리전 프록시(api/proxy.js, 환경변수 NJ_PROXY_URL / NJ_PROXY_KEY) — 2026-11 이후 널스잡이 차단해 대부분 timeout.
 반환 항목 형식은 사람인(fetch_jobs.parse)과 같다. 마감된 공고는 제외.
 """
-import html, os, re, sys, time, urllib.parse, urllib.request
+import datetime, html, os, pathlib, re, sys, time, urllib.parse, urllib.request
+
+RAW_DIR = pathlib.Path(__file__).resolve().parent.parent / "data" / "nursejob_raw"   # 집 PC가 받아 둔 원본(scripts/nursejob_local.ps1)
 
 PROXY_URL = os.environ.get("NJ_PROXY_URL", "").strip().rstrip("/")
 PROXY_KEY = os.environ.get("NJ_PROXY_KEY", "").strip()
@@ -81,6 +83,46 @@ def parse(page):
 def search(keyword, area, page=1):
     q = {"m": "jikjong", "smode": "search", "keyword_search": keyword, "w_area1": area, "num": 1, "page": page}
     return f"{BASE}/recruit/list.php?" + urllib.parse.urlencode(q)
+
+
+def _decode(b):
+    try:
+        return b.decode("utf-8")
+    except UnicodeDecodeError:
+        return b.decode("euc-kr", "replace")
+
+
+def collect_local(keywords, max_pages=3, max_age_hours=40):
+    """data/nursejob_raw/{키워드}_{지역}_{페이지}.html 을 파싱. _fetched.txt 가 없거나 오래됐으면 []."""
+    stamp = RAW_DIR / "_fetched.txt"
+    if not stamp.exists():
+        print("널스잡 원본 없음 (data/nursejob_raw/_fetched.txt)", file=sys.stderr); return []
+    try:
+        fetched = datetime.datetime.fromisoformat(stamp.read_text(encoding="utf-8").strip()[:19])
+        age = (datetime.datetime.now() - fetched).total_seconds() / 3600
+    except Exception as e:  # noqa
+        print(f"널스잡 원본 시각 해석 실패: {e}", file=sys.stderr); return []
+    if age > max_age_hours:
+        print(f"널스잡 원본이 오래됨 ({age:.0f}시간 전) → 사용 안 함", file=sys.stderr); return []
+    by_id, kws = {}, {}
+    for kw in keywords:
+        for area in AREAS:
+            for page in range(1, max_pages + 1):
+                f = RAW_DIR / f"{kw}_{area}_{page}.html"
+                if not f.exists():
+                    break
+                got = parse(_decode(f.read_bytes()))
+                for it in got:
+                    by_id.setdefault(it["id"], it)
+                    kws.setdefault(it["id"], [])
+                    if kw not in kws[it["id"]]:
+                        kws[it["id"]].append(kw)
+                if len(got) < 20:
+                    break
+    for i, it in by_id.items():
+        it["keywords"] = kws[i]
+    print(f"[널스잡 원본] {fetched:%Y-%m-%d %H:%M} 수집분, {len(by_id)}건")
+    return list(by_id.values())
 
 
 def collect(keywords, max_pages=5):
