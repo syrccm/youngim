@@ -1,6 +1,115 @@
 {
  "items": [
   {
+   "id": "55917662",
+   "company": "(의)인경의료재단",
+   "title": "(의)인경의료재단 요양병원 수간호사 경력 채용 공고입니다",
+   "location": "경남 양산시",
+   "career": "경력10년↑",
+   "education": "초대졸↑",
+   "type": "정규직",
+   "deadline": "02/21(일)",
+   "posted": "등록일 26/12/23",
+   "sector": "수간호사, 요양병원",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55917662&view_type=search",
+   "keywords": [
+    "수간호사"
+   ],
+   "source": "사람인",
+   "first_seen": "2026-12-24T05:00",
+   "last_seen": "2026-12-24T05:00",
+   "commute": {
+    "verdict": "no",
+    "route": "",
+    "stop": "",
+    "walk_min": null,
+    "note": "이용 가능한 노선이 가지 않는 지역",
+    "address": ""
+   }
+  },
+  {
+   "id": "55917520",
+   "company": "(의)행복한의료재단",
+   "title": "(의)행복한의료재단 요양병원 수간호사 및 간호사",
+   "location": "경남 밀양시",
+   "career": "경력무관",
+   "education": "학력무관",
+   "type": "정규직",
+   "deadline": "01/22(금)",
+   "posted": "등록일 26/12/23",
+   "sector": "간호사, 요양병원",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55917520&view_type=search",
+   "keywords": [
+    "수간호사"
+   ],
+   "source": "사람인",
+   "first_seen": "2026-12-24T05:00",
+   "last_seen": "2026-12-24T05:00",
+   "commute": {
+    "verdict": "no",
+    "route": "",
+    "stop": "",
+    "walk_min": null,
+    "note": "이용 가능한 노선이 가지 않는 지역",
+    "address": ""
+   }
+  },
+  {
+   "id": "55916582",
+   "company": "더탄탄병원",
+   "title": "일반병동 수간호사,간호사23병상/통합병동간호사 구합니다",
+   "location": "부산 사하구",
+   "career": "경력무관",
+   "education": "학력무관",
+   "type": "정규직",
+   "deadline": "01/22(금)",
+   "posted": "수정일 26/12/23",
+   "sector": "수간호사, 간호사, 전문병원",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55916582&view_type=search",
+   "keywords": [
+    "수간호사"
+   ],
+   "source": "사람인",
+   "first_seen": "2026-12-24T05:00",
+   "last_seen": "2026-12-24T05:00",
+   "commute": {
+    "verdict": "no",
+    "route": "",
+    "stop": "",
+    "walk_min": null,
+    "note": "이용 가능한 노선이 가지 않는 지역",
+    "address": ""
+   }
+  },
+  {
+   "id": "55915837",
+   "company": "(의)동일의료재단수영나라요양병원",
+   "title": "(병동) 요양병원 경력직 병동 수간호사 구인합니다.",
+   "location": "부산 수영구",
+   "career": "경력 10~20년",
+   "education": "대졸↑",
+   "type": "정규직",
+   "deadline": "01/22(금)",
+   "posted": "등록일 26/12/23",
+   "sector": "수간호사, 외래, 회복실, 비만클리닉, E/N",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55915837&view_type=search",
+   "keywords": [
+    "수간호사"
+   ],
+   "source": "사람인",
+   "first_seen": "2026-12-24T05:00",
+   "last_seen": "2026-12-24T05:00",
+   "commute": {
+    "address": "부산 수영구 연수로 404",
+    "auto": true,
+    "verdict": "ok",
+    "route": "155",
+    "stop": "수영교차로.수영역",
+    "walk_min": 4,
+    "note": "자동 판정 · 가장 가까운 정류장 155번 수영교차로.수영역 직선 205m"
+   }
+  },
+  {
    "id": "55913121",
    "company": "더미즈웰 산부인과",
    "title": "신생아실 수간호사 모십니다",
@@ -17,7 +126,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-23T10:34",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -44,7 +153,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-23T10:34",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -71,7 +180,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-23T10:34",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -98,7 +207,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-23T10:34",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 금정구 서동로 172",
     "auto": true,
@@ -127,7 +236,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-23T10:34",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -154,7 +263,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-23T10:34",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -183,7 +292,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-23T10:34",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -210,7 +319,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-22T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 부산진구 새싹로14번길 14",
     "auto": true,
@@ -238,7 +347,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-22T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -265,7 +374,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-19T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -292,7 +401,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-19T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -319,7 +428,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-19T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -346,7 +455,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-19T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 부산진구 개금온정로 5",
     "auto": true,
@@ -374,7 +483,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-17T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -401,34 +510,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-17T05:00",
-   "last_seen": "2026-12-23T10:34",
-   "commute": {
-    "verdict": "no",
-    "route": "",
-    "stop": "",
-    "walk_min": null,
-    "note": "이용 가능한 노선이 가지 않는 지역",
-    "address": ""
-   }
-  },
-  {
-   "id": "55853834",
-   "company": "더탄탄병원",
-   "title": "일반병동 수간호사님 모십니다.(OS,NS)23병상(day 시간 근무)",
-   "location": "부산 사하구",
-   "career": "경력10년↑",
-   "education": "학력무관",
-   "type": "정규직",
-   "deadline": "01/15(금)",
-   "posted": "수정일 26/12/23",
-   "sector": "수간호사, 간호사, 전문병원",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55853834&view_type=search",
-   "keywords": [
-    "수간호사"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-17T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -455,7 +537,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-16T00:35",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -483,7 +565,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-16T00:35",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 부산진구 봉수로 18",
     "auto": true,
@@ -515,7 +597,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-16T00:35",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -542,7 +624,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-15T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -569,7 +651,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-12T19:22",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -598,7 +680,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-11T18:56",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 부산진구 중앙대로 663",
     "auto": true,
@@ -626,7 +708,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-11T18:56",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -653,7 +735,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-10T17:40",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -680,7 +762,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-23T10:34",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -707,7 +789,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-10T17:40",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "ok",
     "route": "115-1",
@@ -734,7 +816,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-10T17:40",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 금정구 중앙대로 1829",
     "auto": true,
@@ -763,7 +845,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-09T13:28",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -791,7 +873,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-08T15:36",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -819,7 +901,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-08T15:36",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 부산진구 봉수로 18",
     "auto": true,
@@ -848,7 +930,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-08T15:36",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -875,7 +957,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-05T11:10",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -902,7 +984,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-05T11:10",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -929,7 +1011,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-04T05:22",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -956,7 +1038,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-04T05:22",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 금정구 중앙대로 1701",
     "auto": true,
@@ -984,7 +1066,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-04T05:22",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 동래구 여고로 5",
     "auto": true,
@@ -1012,7 +1094,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-01T18:10",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -1039,7 +1121,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-01T18:10",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -1067,7 +1149,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-01T18:10",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -1094,7 +1176,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-11-29T09:59",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 동래구 시실로 12",
     "auto": true,
@@ -1122,7 +1204,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-11-26T11:34",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "far",
     "route": "155",
@@ -1140,7 +1222,7 @@
    "career": "경력무관",
    "education": "학력무관",
    "type": "정규직",
-   "deadline": "내일마감",
+   "deadline": "오늘마감",
    "posted": "등록일 26/11/24",
    "sector": "수간호사, 간호사, 책임간호사, 심사간호사, 마취간호사",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55660627&view_type=search",
@@ -1149,7 +1231,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-11-25T12:16",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "unknown",
     "route": "",
@@ -1176,7 +1258,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-11-12T13:03",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -1189,13 +1271,13 @@
   {
    "id": "55529110",
    "company": "부산더존한방병원",
-   "title": "더존한방병원[대연점] D/E 병동간호사 충원(차지/액팅)",
+   "title": "부산더존한방병원[대연동] D/E 병동간호사 충원(차지/액팅)",
    "location": "부산 남구",
    "career": "경력",
    "education": "초대졸↑",
    "type": "정규직",
    "deadline": "채용시",
-   "posted": "수정일 26/12/21",
+   "posted": "수정일 26/12/23",
    "sector": "수간호사, 간호사, 책임간호사, 심사간호사, 마취간호사",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55529110&view_type=search",
    "keywords": [
@@ -1203,7 +1285,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-11-10T12:38",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "ok",
     "route": "155",
@@ -1231,7 +1313,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-19T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -1258,7 +1340,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-15T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -1285,7 +1367,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-03T00:53",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 동래구 시실로 12",
     "auto": true,
@@ -1313,7 +1395,92 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-03T00:53",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
+   "commute": {
+    "verdict": "no",
+    "route": "",
+    "stop": "",
+    "walk_min": null,
+    "note": "이용 가능한 노선이 가지 않는 지역",
+    "address": ""
+   }
+  },
+  {
+   "id": "55918578",
+   "company": "양산성모병원",
+   "title": "양산성모병원 간호부 통합 채용(소아병동,통합병동,투석,수술)",
+   "location": "경남 양산시",
+   "career": "경력",
+   "education": "초대졸↑",
+   "type": "정규직",
+   "deadline": "01/31(일)",
+   "posted": "수정일 26/12/23",
+   "sector": "간호사, 간호조무사, 종합병원",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55918578&view_type=search",
+   "keywords": [
+    "인공신장실",
+    "투석",
+    "투석병동",
+    "간호부"
+   ],
+   "source": "사람인",
+   "first_seen": "2026-12-24T05:00",
+   "last_seen": "2026-12-24T05:00",
+   "commute": {
+    "verdict": "no",
+    "route": "",
+    "stop": "",
+    "walk_min": null,
+    "note": "이용 가능한 노선이 가지 않는 지역",
+    "address": ""
+   }
+  },
+  {
+   "id": "55914649",
+   "company": "이샘병원",
+   "title": "[이샘병원] 병동 간호사/간호조무사 채용(N Keep / 3교대)",
+   "location": "부산 부산진구",
+   "career": "경력1년↑",
+   "education": "학력무관",
+   "type": "정규직",
+   "deadline": "01/22(금)",
+   "posted": "수정일 26/12/23",
+   "sector": "인공신장실, 간호사, 책임간호사, 상담간호사, 간호조무사",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55914649&view_type=search",
+   "keywords": [
+    "인공신장실"
+   ],
+   "source": "사람인",
+   "first_seen": "2026-12-24T05:00",
+   "last_seen": "2026-12-24T05:00",
+   "commute": {
+    "address": "부산 부산진구 황령대로 12",
+    "auto": true,
+    "verdict": "ok2",
+    "route": "52",
+    "stop": "범내골역",
+    "walk_min": 2,
+    "note": "자동 판정 · 반여3동 정류장에서 52번, 범내골역 직선 108m"
+   }
+  },
+  {
+   "id": "55914156",
+   "company": "친절한내과의원",
+   "title": "친절한내과의원 방사선사 선생님 구인합니다.",
+   "location": "경남 김해시",
+   "career": "경력무관",
+   "education": "학력무관",
+   "type": "정규직",
+   "deadline": "01/22(금)",
+   "posted": "수정일 26/12/23",
+   "sector": "신장내과, 내과, 방사선사, 원무, 개인병원",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55914156&view_type=search",
+   "keywords": [
+    "인공신장실"
+   ],
+   "source": "사람인",
+   "first_seen": "2026-12-24T05:00",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -1340,7 +1507,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-23T10:34",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -1369,7 +1536,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-23T10:34",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -1396,7 +1563,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-22T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -1424,7 +1591,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-22T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -1451,7 +1618,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-22T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 부산진구 가야대로 451",
     "auto": true,
@@ -1479,7 +1646,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-22T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -1487,34 +1654,6 @@
     "walk_min": null,
     "note": "이용 가능한 노선이 가지 않는 지역",
     "address": ""
-   }
-  },
-  {
-   "id": "55890947",
-   "company": "이샘병원",
-   "title": "[이샘병원] 병동 간호조무사 채용(3교대)",
-   "location": "부산 부산진구",
-   "career": "경력1년↑",
-   "education": "학력무관",
-   "type": "정규직",
-   "deadline": "01/20(수)",
-   "posted": "수정일 26/12/21",
-   "sector": "인공신장실, 간호사, 책임간호사, 상담간호사, 간호조무사",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55890947&view_type=search",
-   "keywords": [
-    "인공신장실"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-22T05:00",
-   "last_seen": "2026-12-23T10:34",
-   "commute": {
-    "address": "부산 부산진구 황령대로 12",
-    "auto": true,
-    "verdict": "ok2",
-    "route": "52",
-    "stop": "범내골역",
-    "walk_min": 2,
-    "note": "자동 판정 · 반여3동 정류장에서 52번, 범내골역 직선 108m"
    }
   },
   {
@@ -1535,7 +1674,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-22T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -1562,7 +1701,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-20T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -1589,7 +1728,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-19T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 금정구 중앙대로1685번길 12",
     "auto": true,
@@ -1620,7 +1759,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-19T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -1647,7 +1786,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-19T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -1674,7 +1813,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-19T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 금정구 중앙대로1685번길 12",
     "auto": true,
@@ -1703,7 +1842,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-19T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "ok",
     "route": "155",
@@ -1732,7 +1871,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-17T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -1759,7 +1898,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-14T10:51",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -1786,37 +1925,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-14T10:51",
-   "last_seen": "2026-12-23T10:34",
-   "commute": {
-    "verdict": "no",
-    "route": "",
-    "stop": "",
-    "walk_min": null,
-    "note": "이용 가능한 노선이 가지 않는 지역",
-    "address": ""
-   }
-  },
-  {
-   "id": "55824048",
-   "company": "스마트나라요양병원",
-   "title": "스마트 나라 요양 병원 인공 신장실 간호사 구인",
-   "location": "부산 사상구",
-   "career": "경력1년↑",
-   "education": "초대졸↑",
-   "type": "정규직",
-   "deadline": "01/11(월)",
-   "posted": "등록일 26/12/12",
-   "sector": "간호사, 요양병원",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55824048&view_type=search",
-   "keywords": [
-    "인공신장실",
-    "신장실",
-    "투석",
-    "투석실"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-12T19:22",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -1844,7 +1953,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-11T18:56",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -1872,7 +1981,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-10T17:40",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -1901,7 +2010,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-09T13:28",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 부산진구 개금온정로 5",
     "auto": true,
@@ -1931,7 +2040,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-04T05:22",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 동래구 반송로 352",
     "auto": true,
@@ -1960,7 +2069,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-03T00:53",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -1987,7 +2096,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-01T18:10",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 남구 용호로232번길 25-14",
     "auto": true,
@@ -2015,7 +2124,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-01T18:10",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -2043,7 +2152,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-01T18:10",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 금정구 중앙대로1685번길 12",
     "auto": true,
@@ -2072,7 +2181,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-01T18:10",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 금정구 중앙대로1685번길 12",
     "auto": true,
@@ -2101,7 +2210,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-16T00:35",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -2128,7 +2237,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-11-30T10:43",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -2158,34 +2267,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-11-27T11:34",
-   "last_seen": "2026-12-23T10:34",
-   "commute": {
-    "verdict": "no",
-    "route": "",
-    "stop": "",
-    "walk_min": null,
-    "note": "이용 가능한 노선이 가지 않는 지역",
-    "address": ""
-   }
-  },
-  {
-   "id": "55667555",
-   "company": "양산성모병원",
-   "title": "양산성모병원 인공신장실 간호사 구인(신규도 가능)",
-   "location": "경남 양산시",
-   "career": "경력1년↑",
-   "education": "초대졸↑",
-   "type": "정규직",
-   "deadline": "12/25(금)",
-   "posted": "수정일 26/11/30",
-   "sector": "간호사, 종합병원",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55667555&view_type=search",
-   "keywords": [
-    "인공신장실"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-11-25T12:16",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -2203,7 +2285,7 @@
    "career": "경력1년↑",
    "education": "초대졸↑",
    "type": "정규직·계약직",
-   "deadline": "12/25(금)",
+   "deadline": "내일마감",
    "posted": "등록일 26/11/25",
    "sector": "간호사, 내과",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55666313&view_type=search",
@@ -2214,63 +2296,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-11-25T12:16",
-   "last_seen": "2026-12-23T10:34",
-   "commute": {
-    "verdict": "no",
-    "route": "",
-    "stop": "",
-    "walk_min": null,
-    "note": "이용 가능한 노선이 가지 않는 지역",
-    "address": ""
-   }
-  },
-  {
-   "id": "55649239",
-   "company": "신우내과",
-   "title": "신우내과 인공신장실 간호사 모집",
-   "location": "부산 사상구",
-   "career": "경력무관",
-   "education": "초대졸↑",
-   "type": "정규직",
-   "deadline": "오늘마감",
-   "posted": "등록일 26/11/23",
-   "sector": "간호사, 인공신장실",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55649239&view_type=search",
-   "keywords": [
-    "인공신장실",
-    "신장실",
-    "투석"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-11-24T13:31",
-   "last_seen": "2026-12-23T10:34",
-   "commute": {
-    "verdict": "no",
-    "route": "",
-    "stop": "",
-    "walk_min": null,
-    "note": "이용 가능한 노선이 가지 않는 지역",
-    "address": ""
-   }
-  },
-  {
-   "id": "55640460",
-   "company": "초록내과의원",
-   "title": "인공신장실 간호사",
-   "location": "경남 창원시 성산구",
-   "career": "경력",
-   "education": "초대졸↑",
-   "type": "정규직",
-   "deadline": "오늘마감",
-   "posted": "등록일 26/11/23",
-   "sector": "간호사, 내과",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55640460&view_type=search",
-   "keywords": [
-    "인공신장실"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-11-23T09:33",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -2298,7 +2324,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-22T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -2325,7 +2351,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-19T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -2352,7 +2378,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-17T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -2379,7 +2405,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-17T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -2406,7 +2432,34 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-16T00:35",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
+   "commute": {
+    "verdict": "no",
+    "route": "",
+    "stop": "",
+    "walk_min": null,
+    "note": "이용 가능한 노선이 가지 않는 지역",
+    "address": ""
+   }
+  },
+  {
+   "id": "55919086",
+   "company": "초록내과의원",
+   "title": "[정규직/계약직] 신장실 근무 경력사원 모집합니다",
+   "location": "경남 창원시",
+   "career": "경력",
+   "education": "학력무관",
+   "type": "정규직·계약직",
+   "deadline": "01/22(금)",
+   "posted": "등록일 26/12/23",
+   "sector": "간호사, 내과",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55919086&view_type=search",
+   "keywords": [
+    "신장실"
+   ],
+   "source": "사람인",
+   "first_seen": "2026-12-24T05:00",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -2435,7 +2488,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-22T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -2464,7 +2517,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-20T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -2491,7 +2544,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-16T00:35",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -2518,7 +2571,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-23T10:34",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -2546,7 +2599,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-20T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 남구 진남로36번길 45",
     "auto": true,
@@ -2556,33 +2609,6 @@
     "walk_min": 14,
     "transfer": false,
     "note": "자동 판정 · 155번 경성대학교입구 직선 803m"
-   }
-  },
-  {
-   "id": "55860768",
-   "company": "늘곁에재가복지센터",
-   "title": "양산 서창 대동이미지타운 오후타임 요양보호사님 모집 합니다",
-   "location": "경남 양산시",
-   "career": "경력무관",
-   "education": "학력무관",
-   "type": "정규직",
-   "deadline": "12/30(수)",
-   "posted": "수정일 26/12/16",
-   "sector": "요양보호사, 보건소",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55860768&view_type=search",
-   "keywords": [
-    "투석"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-17T05:00",
-   "last_seen": "2026-12-23T10:34",
-   "commute": {
-    "verdict": "no",
-    "route": "",
-    "stop": "",
-    "walk_min": null,
-    "note": "이용 가능한 노선이 가지 않는 지역",
-    "address": ""
    }
   },
   {
@@ -2604,7 +2630,34 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-17T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
+   "commute": {
+    "verdict": "no",
+    "route": "",
+    "stop": "",
+    "walk_min": null,
+    "note": "이용 가능한 노선이 가지 않는 지역",
+    "address": ""
+   }
+  },
+  {
+   "id": "55860768",
+   "company": "늘곁에재가복지센터",
+   "title": "양산 서창 대동이미지타운 오후타임 요양보호사님 모집 합니다",
+   "location": "경남 양산시",
+   "career": "경력무관",
+   "education": "학력무관",
+   "type": "정규직",
+   "deadline": "12/30(수)",
+   "posted": "수정일 26/12/16",
+   "sector": "요양보호사, 보건소",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55860768&view_type=search",
+   "keywords": [
+    "투석"
+   ],
+   "source": "사람인",
+   "first_seen": "2026-12-17T05:00",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -2631,7 +2684,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-19T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -2658,7 +2711,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-16T00:35",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 남구 수영로 56-1",
     "auto": true,
@@ -2667,33 +2720,6 @@
     "stop": "",
     "walk_min": null,
     "note": "자동 판정 · 가장 가까운 정류장(52번 부산진시장)까지 직선 1374m"
-   }
-  },
-  {
-   "id": "55821775",
-   "company": "심청이노인복지센터",
-   "title": "평거동 방문 요양보호사 모집 (긴급돌봄)",
-   "location": "경남 진주시",
-   "career": "경력무관",
-   "education": "학력무관",
-   "type": "프리랜서",
-   "deadline": "오늘마감",
-   "posted": "수정일 26/12/11",
-   "sector": "간병인, 복지시설",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55821775&view_type=search",
-   "keywords": [
-    "투석"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-12T19:22",
-   "last_seen": "2026-12-23T10:34",
-   "commute": {
-    "verdict": "no",
-    "route": "",
-    "stop": "",
-    "walk_min": null,
-    "note": "이용 가능한 노선이 가지 않는 지역",
-    "address": ""
    }
   },
   {
@@ -2713,7 +2739,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-04T05:22",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -2740,7 +2766,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-23T10:34",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -2767,7 +2793,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-23T10:34",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -2794,7 +2820,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-21T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -2822,7 +2848,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-19T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -2849,7 +2875,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-16T00:35",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -2876,7 +2902,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-15T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -2903,7 +2929,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-15T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -2930,7 +2956,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-11T18:56",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -2957,7 +2983,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-11T18:56",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 금정구 수림로 15",
     "auto": true,
@@ -2985,7 +3011,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-03T00:53",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -3012,7 +3038,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-11-25T12:16",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -3039,7 +3065,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-17T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -3057,7 +3083,7 @@
    "career": "경력무관",
    "education": "학력무관",
    "type": "계약직",
-   "deadline": "12/25(금)",
+   "deadline": "내일마감",
    "posted": "수정일 26/12/11",
    "sector": "간호조무사, 병원·진료",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55821694&view_type=search",
@@ -3066,7 +3092,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-12T19:22",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -3093,7 +3119,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-03T00:53",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 금정구 중앙대로 1590",
     "auto": true,
@@ -3105,31 +3131,30 @@
    }
   },
   {
-   "id": "55891273",
-   "company": "바르게이어온치과의원",
-   "title": "바온치과 진료실 서브 모집합니다.",
-   "location": "부산 동구",
-   "career": "경력무관",
-   "education": "초대졸↑",
+   "id": "55916236",
+   "company": "더편한류마마디의원",
+   "title": "[더편한류마마디의원] 병동 팀장(간호 조무사) 구인합니다",
+   "location": "경남 창원시 의창구",
+   "career": "경력",
+   "education": "학력무관",
    "type": "정규직",
-   "deadline": "01/20(수)",
-   "posted": "등록일 26/12/21",
-   "sector": "치과, 치과병원, 치과의원, 치과",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55891273&view_type=search",
+   "deadline": "02/21(일)",
+   "posted": "등록일 26/12/23",
+   "sector": "간호사, 간호조무사, 내과, 신경외과",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55916236&view_type=search",
    "keywords": [
     "간호과장"
    ],
    "source": "사람인",
-   "first_seen": "2026-12-22T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "first_seen": "2026-12-24T05:00",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
-    "address": "부산 동구 초량로 35",
-    "auto": true,
-    "verdict": "ok2",
-    "route": "52",
-    "stop": "부산고교",
-    "walk_min": 3,
-    "note": "자동 판정 · 반여3동 정류장에서 52번, 부산고교 직선 193m"
+    "verdict": "no",
+    "route": "",
+    "stop": "",
+    "walk_min": null,
+    "note": "이용 가능한 노선이 가지 않는 지역",
+    "address": ""
    }
   },
   {
@@ -3149,7 +3174,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-19T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 연제구 고분로13번길 15",
     "auto": true,
@@ -3177,7 +3202,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-08T15:36",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 남구 수영로 204",
     "auto": true,
@@ -3206,7 +3231,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-01T18:10",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -3224,7 +3249,7 @@
    "career": "경력무관",
    "education": "초대졸↑",
    "type": "정규직",
-   "deadline": "12/25(금)",
+   "deadline": "내일마감",
    "posted": "등록일 26/11/25",
    "sector": "치과의원, 치과",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55670870&view_type=search",
@@ -3233,7 +3258,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-11-26T11:34",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 해운대구 해운대로 415",
     "auto": true,
@@ -3242,33 +3267,6 @@
     "stop": "부산문화여고",
     "walk_min": 4,
     "note": "자동 판정 · 가장 가까운 정류장 115-1번 부산문화여고 직선 246m"
-   }
-  },
-  {
-   "id": "55666339",
-   "company": "더편한류마마디의원",
-   "title": "[더편한류마마디의원] 병동 팀장 구인합니다",
-   "location": "경남 창원시 의창구",
-   "career": "경력",
-   "education": "학력무관",
-   "type": "정규직",
-   "deadline": "채용시",
-   "posted": "등록일 26/11/25",
-   "sector": "간호사, 간호조무사, 내과, 신경외과",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55666339&view_type=search",
-   "keywords": [
-    "간호과장"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-11-25T12:16",
-   "last_seen": "2026-12-23T10:34",
-   "commute": {
-    "verdict": "no",
-    "route": "",
-    "stop": "",
-    "walk_min": null,
-    "note": "이용 가능한 노선이 가지 않는 지역",
-    "address": ""
    }
   },
   {
@@ -3288,7 +3286,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-11-25T12:16",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -3299,31 +3297,165 @@
    }
   },
   {
-   "id": "55648048",
-   "company": "고운플란트치과의원",
-   "title": "[주4.5일][최고우대]부전역 바로 앞 치과위생사 모집",
-   "location": "부산 부산진구",
-   "career": "신입·경력",
-   "education": "초대졸↑",
-   "type": "정규직",
-   "deadline": "채용시",
-   "posted": "수정일 26/11/23",
-   "sector": "치과위생사, 치과",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55648048&view_type=search",
+   "id": "55918310",
+   "company": "삼성서울정형외과의원",
+   "title": "진해 삼성서울정형외과 간호조무사 채용(정규직 및 계약직)",
+   "location": "경남 창원시",
+   "career": "경력무관",
+   "education": "학력무관",
+   "type": "정규직·계약직",
+   "deadline": "01/22(금)",
+   "posted": "등록일 26/12/23",
+   "sector": "간호조무사, 정형외과",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55918310&view_type=search",
    "keywords": [
-    "간호과장"
+    "간호부"
    ],
    "source": "사람인",
-   "first_seen": "2026-11-24T13:31",
-   "last_seen": "2026-12-23T10:34",
+   "first_seen": "2026-12-24T05:00",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
-    "address": "부산 부산진구 중앙대로 792",
-    "auto": true,
-    "verdict": "ok2",
-    "route": "52",
-    "stop": "부전역",
+    "verdict": "no",
+    "route": "",
+    "stop": "",
+    "walk_min": null,
+    "note": "이용 가능한 노선이 가지 않는 지역",
+    "address": ""
+   }
+  },
+  {
+   "id": "55916673",
+   "company": "(의)센텀의료재단",
+   "title": "센텀종합병원 요양보호사 모집",
+   "location": "부산 수영구",
+   "career": "경력무관",
+   "education": "고졸↑",
+   "type": "계약직",
+   "deadline": "01/22(금)",
+   "posted": "등록일 26/12/23",
+   "sector": "요양보호사, 전문병원",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55916673&view_type=search",
+   "keywords": [
+    "간호부"
+   ],
+   "source": "사람인",
+   "first_seen": "2026-12-24T05:00",
+   "last_seen": "2026-12-24T05:00",
+   "commute": {
+    "verdict": "ok",
+    "route": "155",
+    "stop": "수영교차로.수영역",
     "walk_min": 3,
-    "note": "자동 판정 · 반여3동 정류장에서 52번, 부전역 직선 161m"
+    "note": "수영교차로 바로 옆",
+    "address": "수영구 광안동 수영로 677 (센텀종합병원)"
+   }
+  },
+  {
+   "id": "55915627",
+   "company": "(의)진주의료재단",
+   "title": "정신과 간호사 정규직 모집합니다(경력무관)",
+   "location": "경남 진주시",
+   "career": "경력무관",
+   "education": "초대졸↑",
+   "type": "정규직",
+   "deadline": "01/22(금)",
+   "posted": "등록일 26/12/23",
+   "sector": "간호사, 전문병원",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55915627&view_type=search",
+   "keywords": [
+    "간호부"
+   ],
+   "source": "사람인",
+   "first_seen": "2026-12-24T05:00",
+   "last_seen": "2026-12-24T05:00",
+   "commute": {
+    "verdict": "no",
+    "route": "",
+    "stop": "",
+    "walk_min": null,
+    "note": "이용 가능한 노선이 가지 않는 지역",
+    "address": ""
+   }
+  },
+  {
+   "id": "55915513",
+   "company": "(의)호산나의료재단",
+   "title": "D Keep 간호사 모집합니다",
+   "location": "부산 사하구",
+   "career": "경력무관",
+   "education": "초대졸↑",
+   "type": "정규직",
+   "deadline": "01/22(금)",
+   "posted": "등록일 26/12/23",
+   "sector": "간호사, 요양병원, 노인병원",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55915513&view_type=search",
+   "keywords": [
+    "간호부"
+   ],
+   "source": "사람인",
+   "first_seen": "2026-12-24T05:00",
+   "last_seen": "2026-12-24T05:00",
+   "commute": {
+    "verdict": "no",
+    "route": "",
+    "stop": "",
+    "walk_min": null,
+    "note": "이용 가능한 노선이 가지 않는 지역",
+    "address": ""
+   }
+  },
+  {
+   "id": "55915508",
+   "company": "(의)호산나의료재단",
+   "title": "N Keep 간호사 모집합니다",
+   "location": "부산 사하구",
+   "career": "경력무관",
+   "education": "초대졸↑",
+   "type": "정규직",
+   "deadline": "01/22(금)",
+   "posted": "등록일 26/12/23",
+   "sector": "간호사, 요양병원, 노인병원",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55915508&view_type=search",
+   "keywords": [
+    "간호부"
+   ],
+   "source": "사람인",
+   "first_seen": "2026-12-24T05:00",
+   "last_seen": "2026-12-24T05:00",
+   "commute": {
+    "verdict": "no",
+    "route": "",
+    "stop": "",
+    "walk_min": null,
+    "note": "이용 가능한 노선이 가지 않는 지역",
+    "address": ""
+   }
+  },
+  {
+   "id": "55913808",
+   "company": "(의)은성의료재단 좋은리버뷰요양병원",
+   "title": "간호 1등급 간호사 모집/3교대 /D-E/E -keep",
+   "location": "부산 북구",
+   "career": "경력무관",
+   "education": "초대졸↑",
+   "type": "정규직",
+   "deadline": "01/22(금)",
+   "posted": "등록일 26/12/23",
+   "sector": "간호사, 병원·진료",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55913808&view_type=search",
+   "keywords": [
+    "간호부"
+   ],
+   "source": "사람인",
+   "first_seen": "2026-12-24T05:00",
+   "last_seen": "2026-12-24T05:00",
+   "commute": {
+    "verdict": "no",
+    "route": "",
+    "stop": "",
+    "walk_min": null,
+    "note": "이용 가능한 노선이 가지 않는 지역",
+    "address": ""
    }
   },
   {
@@ -3343,7 +3475,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-23T10:34",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -3370,7 +3502,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-23T10:34",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 수영구 남천서로20번길 49",
     "auto": true,
@@ -3399,7 +3531,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-23T10:34",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -3426,7 +3558,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-23T10:34",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 해운대구 해운대해변로 163",
     "auto": true,
@@ -3454,61 +3586,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-23T10:34",
-   "last_seen": "2026-12-23T10:34",
-   "commute": {
-    "verdict": "no",
-    "route": "",
-    "stop": "",
-    "walk_min": null,
-    "note": "이용 가능한 노선이 가지 않는 지역",
-    "address": ""
-   }
-  },
-  {
-   "id": "55903457",
-   "company": "(의)호산나의료재단",
-   "title": "D Keep 간호사 모집합니다",
-   "location": "부산 사하구",
-   "career": "경력무관",
-   "education": "초대졸↑",
-   "type": "정규직",
-   "deadline": "01/21(목)",
-   "posted": "등록일 26/12/22",
-   "sector": "간호사, 요양병원, 노인병원",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55903457&view_type=search",
-   "keywords": [
-    "간호부"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-23T10:34",
-   "last_seen": "2026-12-23T10:34",
-   "commute": {
-    "verdict": "no",
-    "route": "",
-    "stop": "",
-    "walk_min": null,
-    "note": "이용 가능한 노선이 가지 않는 지역",
-    "address": ""
-   }
-  },
-  {
-   "id": "55903451",
-   "company": "(의)호산나의료재단",
-   "title": "N Keep 간호사 모집합니다",
-   "location": "부산 사하구",
-   "career": "경력무관",
-   "education": "초대졸↑",
-   "type": "정규직",
-   "deadline": "01/21(목)",
-   "posted": "등록일 26/12/22",
-   "sector": "간호사, 요양병원, 노인병원",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55903451&view_type=search",
-   "keywords": [
-    "간호부"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-23T10:34",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -3535,7 +3613,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-23T10:34",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 동래구 아시아드대로 213",
     "auto": true,
@@ -3563,7 +3641,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-23T10:34",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -3590,7 +3668,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-22T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 해운대구 APEC로 17",
     "auto": true,
@@ -3599,61 +3677,6 @@
     "stop": "센텀시티역.벡스코",
     "walk_min": 7,
     "note": "자동 판정 · 가장 가까운 정류장 155번 센텀시티역.벡스코 직선 385m"
-   }
-  },
-  {
-   "id": "55895515",
-   "company": "(의)센텀의료재단",
-   "title": "센텀종합병원 중앙공급실 경력직 간호조무사 모집",
-   "location": "부산 수영구",
-   "career": "신입·경력",
-   "education": "학력무관",
-   "type": "계약직",
-   "deadline": "02/19(금)",
-   "posted": "등록일 26/12/21",
-   "sector": "간호조무사, 전문병원",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55895515&view_type=search",
-   "keywords": [
-    "간호부"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-22T05:00",
-   "last_seen": "2026-12-23T10:34",
-   "commute": {
-    "verdict": "ok",
-    "route": "155",
-    "stop": "수영교차로.수영역",
-    "walk_min": 3,
-    "note": "수영교차로 바로 옆",
-    "address": "수영구 광안동 수영로 677 (센텀종합병원)"
-   }
-  },
-  {
-   "id": "55895428",
-   "company": "길탑비뇨기과의원",
-   "title": "RN 간호사 직원 채용 합니다",
-   "location": "부산 동구",
-   "career": "경력무관",
-   "education": "고졸↑",
-   "type": "정규직·계약직",
-   "deadline": "01/20(수)",
-   "posted": "등록일 26/12/21",
-   "sector": "간호사, 마취간호사, 심사간호사, QPS간호사, 간호조무사",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55895428&view_type=search",
-   "keywords": [
-    "간호부"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-22T05:00",
-   "last_seen": "2026-12-23T10:34",
-   "commute": {
-    "address": "부산 동구 중앙대로 205",
-    "auto": true,
-    "verdict": "ok2",
-    "route": "52",
-    "stop": "초량역3번출구",
-    "walk_min": 8,
-    "note": "자동 판정 · 반여3동 정류장에서 52번, 초량역3번출구 직선 468m"
    }
   },
   {
@@ -3673,7 +3696,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-22T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -3700,7 +3723,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-22T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -3727,7 +3750,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-22T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -3735,34 +3758,6 @@
     "walk_min": null,
     "note": "이용 가능한 노선이 가지 않는 지역",
     "address": ""
-   }
-  },
-  {
-   "id": "55891434",
-   "company": "(의)건강한사람들의료재단",
-   "title": "병동 간호조무사 모집",
-   "location": "부산 연제구",
-   "career": "경력 2~15년",
-   "education": "고졸↑",
-   "type": "정규직",
-   "deadline": "01/20(수)",
-   "posted": "등록일 26/12/21",
-   "sector": "간호조무사, 요양병원",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55891434&view_type=search",
-   "keywords": [
-    "간호부"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-22T05:00",
-   "last_seen": "2026-12-23T10:34",
-   "commute": {
-    "address": "부산 연제구 고분로 4",
-    "auto": true,
-    "verdict": "ok",
-    "route": "189-1",
-    "stop": "연산교차로",
-    "walk_min": 2,
-    "note": "자동 판정 · 가장 가까운 정류장 189-1번 연산교차로 직선 91m"
    }
   },
   {
@@ -3782,7 +3777,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-22T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "far",
     "route": "36",
@@ -3809,7 +3804,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-22T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -3836,7 +3831,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-22T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "far",
     "route": "36",
@@ -3863,7 +3858,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-22T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -3890,7 +3885,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-22T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -3917,7 +3912,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-22T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -3935,7 +3930,7 @@
    "career": "경력무관",
    "education": "고졸↑",
    "type": "계약직",
-   "deadline": "내일마감",
+   "deadline": "17시마감",
    "posted": "등록일 26/12/21",
    "sector": "간호조무사, 드레싱보조, 외래, 접수/예약, 진료보조",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55889385&view_type=search",
@@ -3944,7 +3939,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-22T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -3971,7 +3966,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-22T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 동구 범일로 85",
     "auto": true,
@@ -4000,7 +3995,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-22T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 동구 범일로 85",
     "auto": true,
@@ -4029,7 +4024,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-22T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 부산진구 중앙대로 805",
     "auto": true,
@@ -4057,7 +4052,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-22T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -4084,7 +4079,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-21T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "ok",
     "route": "36",
@@ -4111,7 +4106,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-20T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 부산진구 서면로 74",
     "auto": true,
@@ -4139,7 +4134,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-19T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -4166,7 +4161,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-19T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -4193,7 +4188,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-19T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 금정구 중앙대로 1580",
     "auto": true,
@@ -4221,7 +4216,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-19T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -4248,7 +4243,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-19T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -4275,7 +4270,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-19T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 부산진구 중앙대로 805",
     "auto": true,
@@ -4303,7 +4298,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-19T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -4330,7 +4325,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-19T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -4357,7 +4352,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-19T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -4384,7 +4379,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-19T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -4411,7 +4406,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-19T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "unknown",
     "route": "",
@@ -4438,7 +4433,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-17T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "unknown",
     "route": "",
@@ -4465,7 +4460,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-17T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -4492,7 +4487,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-17T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 수영구 남천동 345",
     "auto": true,
@@ -4520,7 +4515,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-17T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -4547,7 +4542,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-17T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -4574,7 +4569,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-17T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -4601,7 +4596,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-17T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -4628,7 +4623,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-17T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 금정구 중앙대로 1931",
     "auto": true,
@@ -4637,33 +4632,6 @@
     "stop": "",
     "walk_min": null,
     "note": "자동 판정 · 가장 가까운 정류장(144번 까치공원)까지 직선 2126m"
-   }
-  },
-  {
-   "id": "55852841",
-   "company": "(의)굿타임의료재단",
-   "title": "함께할 3교대 간호조무사 모집공고 [경력우대]",
-   "location": "부산 사하구",
-   "career": "경력1년↑",
-   "education": "고졸↑",
-   "type": "정규직",
-   "deadline": "01/15(금)",
-   "posted": "수정일 26/12/18",
-   "sector": "간호조무사, 전문병원",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55852841&view_type=search",
-   "keywords": [
-    "간호부"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-17T05:00",
-   "last_seen": "2026-12-23T10:34",
-   "commute": {
-    "verdict": "no",
-    "route": "",
-    "stop": "",
-    "walk_min": null,
-    "note": "사하구는 4개 노선 미경유",
-    "address": "사하구"
    }
   },
   {
@@ -4683,7 +4651,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-16T00:35",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -4710,7 +4678,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-15T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 부산진구 백양대로 252",
     "auto": true,
@@ -4738,7 +4706,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-14T10:51",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 수영구 남천동 345",
     "auto": true,
@@ -4766,7 +4734,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-14T10:51",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -4793,7 +4761,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-13T23:43",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 부산진구 동평로 94",
     "auto": true,
@@ -4821,7 +4789,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-12T19:22",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 금정구 무학송로 143",
     "auto": true,
@@ -4850,7 +4818,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-12T19:22",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -4877,7 +4845,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-11T18:56",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 부산진구 중앙대로 792",
     "auto": true,
@@ -4905,7 +4873,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-22T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -4932,7 +4900,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-11T18:56",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 기장군 기장읍 대청로36번길 11-33",
     "auto": true,
@@ -4960,7 +4928,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-10T17:40",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -4987,7 +4955,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-10T17:40",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 사하구 낙동남로 1412",
     "auto": true,
@@ -5015,7 +4983,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-10T17:40",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -5042,7 +5010,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-09T13:28",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -5069,7 +5037,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-09T13:28",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -5096,7 +5064,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-09T13:28",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -5123,7 +5091,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-08T15:36",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "ok",
     "route": "115-1",
@@ -5150,7 +5118,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-08T15:36",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "ok",
     "route": "36",
@@ -5158,33 +5126,6 @@
     "walk_min": 5,
     "note": "연산역 도보 5분, 189-1 연산교차로도 가능",
     "address": "연제구 연산동 중앙대로 1078 (금송요양병원)"
-   }
-  },
-  {
-   "id": "55780555",
-   "company": "(의)인당의료재단 부민병원",
-   "title": "[부산]간호부 수술실 진료지원 간호사(PA) 모집 안내",
-   "location": "부산 북구",
-   "career": "경력무관",
-   "education": "초대졸↑",
-   "type": "정규직",
-   "deadline": "01/07(목)",
-   "posted": "등록일 26/12/08",
-   "sector": "종합병원, 업무보조, 종합병원",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55780555&view_type=search",
-   "keywords": [
-    "간호부"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-08T15:36",
-   "last_seen": "2026-12-23T10:34",
-   "commute": {
-    "verdict": "no",
-    "route": "",
-    "stop": "",
-    "walk_min": null,
-    "note": "이용 가능한 노선이 가지 않는 지역",
-    "address": ""
    }
   },
   {
@@ -5204,7 +5145,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-08T15:36",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "unknown",
     "route": "",
@@ -5231,7 +5172,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-07T10:39",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 동래구 아시아드대로 213",
     "auto": true,
@@ -5259,7 +5200,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-06T10:22",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "unknown",
     "route": "",
@@ -5286,7 +5227,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-05T11:10",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 부산진구 중앙대로 663",
     "auto": true,
@@ -5314,7 +5255,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-05T11:10",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -5341,7 +5282,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-05T11:10",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "ok",
     "route": "155",
@@ -5368,7 +5309,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-05T11:10",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 부산진구 부전로 144-3",
     "auto": true,
@@ -5396,7 +5337,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-05T11:10",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "ok",
     "route": "155",
@@ -5423,7 +5364,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-04T05:22",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -5450,7 +5391,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-04T05:22",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 부산진구 부전로 144-3",
     "auto": true,
@@ -5478,7 +5419,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-04T05:22",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -5505,7 +5446,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-04T05:22",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -5532,7 +5473,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-03T00:53",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 남구 석포로26번길 17",
     "auto": true,
@@ -5561,7 +5502,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-03T00:53",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "ok",
     "route": "189-1",
@@ -5588,7 +5529,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-03T00:53",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -5615,7 +5556,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-20T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -5642,7 +5583,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-04T05:22",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -5669,7 +5610,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-01T18:10",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -5696,7 +5637,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-01T18:10",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 부산진구 동평로 94",
     "auto": true,
@@ -5724,7 +5665,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-01T18:10",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -5737,13 +5678,13 @@
   {
    "id": "55705626",
    "company": "학장성심요양병원",
-   "title": "[학장성심요양병원] E-Keep간호사 모집합니다.",
+   "title": "[학장성심요양병원] E-Keep간호사 모집합니다",
    "location": "부산 사상구",
    "career": "경력",
    "education": "학력무관",
    "type": "정규직",
    "deadline": "12/30(수)",
-   "posted": "등록일 26/11/30",
+   "posted": "수정일 26/12/23",
    "sector": "간호사, 요양병원",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55705626&view_type=search",
    "keywords": [
@@ -5751,7 +5692,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-01T18:10",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -5778,40 +5719,13 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-01T18:10",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
     "stop": "",
     "walk_min": null,
     "note": "이용 가능한 노선이 가지 않는 지역",
-    "address": ""
-   }
-  },
-  {
-   "id": "55704121",
-   "company": "척바른의원",
-   "title": "[[높은일급+인센]] 간호조무사 정규직 채용 공고",
-   "location": "부산 해운대구",
-   "career": "경력2년↑",
-   "education": "고졸↑",
-   "type": "정규직",
-   "deadline": "12/30(수)",
-   "posted": "수정일 26/12/14",
-   "sector": "간호조무사, 병원·진료, 물리치료, 가정의학과",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55704121&view_type=search",
-   "keywords": [
-    "간호부"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-01T18:10",
-   "last_seen": "2026-12-23T10:34",
-   "commute": {
-    "verdict": "unknown",
-    "route": "",
-    "stop": "",
-    "walk_min": null,
-    "note": "기관 위치 확인 필요",
     "address": ""
    }
   },
@@ -5832,7 +5746,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-01T18:10",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "ok",
     "route": "155",
@@ -5859,7 +5773,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-01T18:10",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "ok",
     "route": "155",
@@ -5886,7 +5800,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-11-30T10:43",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -5913,7 +5827,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-11-30T10:43",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -5940,7 +5854,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-11-30T10:43",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "ok",
     "route": "36",
@@ -5967,7 +5881,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-11-29T09:59",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 부산진구 동평로 94",
     "auto": true,
@@ -5995,7 +5909,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-11-29T09:59",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "far",
     "route": "155",
@@ -6022,7 +5936,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-11-28T11:25",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -6049,7 +5963,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-11-27T11:34",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -6076,7 +5990,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-11-27T11:34",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 동래구 금강로 91",
     "auto": true,
@@ -6095,7 +6009,7 @@
    "career": "경력무관",
    "education": "초대졸↑",
    "type": "정규직",
-   "deadline": "12/25(금)",
+   "deadline": "내일마감",
    "posted": "등록일 26/11/25",
    "sector": "간호사, 소아과",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55670044&view_type=search",
@@ -6104,7 +6018,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-11-26T11:34",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -6122,7 +6036,7 @@
    "career": "경력무관",
    "education": "학력무관",
    "type": "정규직",
-   "deadline": "12/25(금)",
+   "deadline": "내일마감",
    "posted": "수정일 26/12/08",
    "sector": "간호조무사, 전문병원",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55669744&view_type=search",
@@ -6131,7 +6045,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-11-26T11:34",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 부산진구 동천로107번길 8",
     "auto": true,
@@ -6150,7 +6064,7 @@
    "career": "경력무관",
    "education": "초대졸↑",
    "type": "정규직",
-   "deadline": "12/25(금)",
+   "deadline": "내일마감",
    "posted": "등록일 26/11/25",
    "sector": "간호사, 전문병원",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55668577&view_type=search",
@@ -6159,7 +6073,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-11-26T11:34",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -6177,7 +6091,7 @@
    "career": "경력무관",
    "education": "초대졸↑",
    "type": "정규직",
-   "deadline": "12/25(금)",
+   "deadline": "내일마감",
    "posted": "등록일 26/11/25",
    "sector": "간호사, 요양병원",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55667941&view_type=search",
@@ -6186,7 +6100,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-11-25T12:16",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 기장군 기장읍 대청로36번길 11-33",
     "auto": true,
@@ -6205,7 +6119,7 @@
    "career": "경력무관",
    "education": "초대졸↑",
    "type": "정규직",
-   "deadline": "12/25(금)",
+   "deadline": "내일마감",
    "posted": "등록일 26/11/25",
    "sector": "간호사, 요양병원",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55667240&view_type=search",
@@ -6214,7 +6128,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-11-25T12:16",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 부산진구 백양대로 252",
     "auto": true,
@@ -6233,7 +6147,7 @@
    "career": "경력2년↑",
    "education": "초대졸↑",
    "type": "정규직·계약직",
-   "deadline": "내일마감",
+   "deadline": "오늘마감",
    "posted": "등록일 26/11/24",
    "sector": "간호사, 종합병원",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55656864&view_type=search",
@@ -6242,7 +6156,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-11-24T13:31",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "ok",
     "route": "36",
@@ -6260,7 +6174,7 @@
    "career": "경력무관",
    "education": "학력무관",
    "type": "정규직",
-   "deadline": "내일마감",
+   "deadline": "오늘마감",
    "posted": "등록일 26/11/24",
    "sector": "간호조무사, 요양병원",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55654649&view_type=search",
@@ -6269,7 +6183,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-11-24T13:31",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -6277,118 +6191,6 @@
     "walk_min": null,
     "note": "이용 가능한 노선이 가지 않는 지역",
     "address": ""
-   }
-  },
-  {
-   "id": "55645601",
-   "company": "더케이부산병원",
-   "title": "더케이부산병원 간호부 병동 3교대 간호사 모십니다.",
-   "location": "부산 금정구",
-   "career": "신입·경력",
-   "education": "학력무관",
-   "type": "정규직·계약직",
-   "deadline": "채용시",
-   "posted": "등록일 26/11/23",
-   "sector": "간호사, 가정의학과, 내과, 소아과, 외과",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55645601&view_type=search",
-   "keywords": [
-    "간호부"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-11-24T13:31",
-   "last_seen": "2026-12-23T10:34",
-   "commute": {
-    "address": "부산 금정구 금정로 244",
-    "auto": true,
-    "verdict": "far",
-    "route": "144",
-    "stop": "까치공원",
-    "walk_min": 16,
-    "transfer": true,
-    "note": "자동 판정 · 반여3동 정류장에서 144번 까치공원 직선 951m"
-   }
-  },
-  {
-   "id": "55642742",
-   "company": "나눔과행복병원",
-   "title": "동래나눔과행복병원 보호사 채용공고",
-   "location": "부산 연제구",
-   "career": "경력무관",
-   "education": "고졸↑",
-   "type": "정규직",
-   "deadline": "내일마감",
-   "posted": "수정일 26/11/23",
-   "sector": "간호조무사, 환자안내, 전문병원",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55642742&view_type=search",
-   "keywords": [
-    "간호부"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-11-24T13:31",
-   "last_seen": "2026-12-23T10:34",
-   "commute": {
-    "address": "부산 연제구 중앙대로 1239",
-    "auto": true,
-    "verdict": "ok2",
-    "route": "52",
-    "stop": "세병교",
-    "walk_min": 5,
-    "note": "자동 판정 · 반여3동 정류장에서 52번, 세병교 직선 308m"
-   }
-  },
-  {
-   "id": "55642299",
-   "company": "중앙효요양병원",
-   "title": "병동 간호조무사 구인합니다.",
-   "location": "부산 사하구",
-   "career": "경력무관",
-   "education": "학력무관",
-   "type": "정규직",
-   "deadline": "오늘마감",
-   "posted": "등록일 26/11/23",
-   "sector": "간호조무사, 요양병원",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55642299&view_type=search",
-   "keywords": [
-    "간호부"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-11-24T13:31",
-   "last_seen": "2026-12-23T10:34",
-   "commute": {
-    "verdict": "no",
-    "route": "",
-    "stop": "",
-    "walk_min": null,
-    "note": "이용 가능한 노선이 가지 않는 지역",
-    "address": ""
-   }
-  },
-  {
-   "id": "55641919",
-   "company": "더하얀의원",
-   "title": "피부과에서 일하실 능력있는 간호조무사 모집합니다",
-   "location": "부산 남구",
-   "career": "경력무관",
-   "education": "학력무관",
-   "type": "정규직",
-   "deadline": "오늘마감",
-   "posted": "등록일 26/11/23",
-   "sector": "환자안내, 피부과, 피부관리사, 성형외과, 피부과",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55641919&view_type=search",
-   "keywords": [
-    "간호부"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-11-24T13:31",
-   "last_seen": "2026-12-23T10:34",
-   "commute": {
-    "address": "부산 남구 수영로 345",
-    "auto": true,
-    "verdict": "ok",
-    "route": "155",
-    "stop": "경성대.부경대역",
-    "walk_min": 1,
-    "note": "자동 판정 · 가장 가까운 정류장 155번 경성대.부경대역 직선 54m"
    }
   },
   {
@@ -6408,7 +6210,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-22T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -6435,7 +6237,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-11-09T18:29",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -6462,7 +6264,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-10T17:40",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "unknown",
     "route": "",
@@ -6489,7 +6291,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-11-05T18:22",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "far",
     "route": "36",
@@ -6516,7 +6318,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-11-05T18:22",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "far",
     "route": "36",
@@ -6543,7 +6345,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-11-05T18:22",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "far",
     "route": "36",
@@ -6570,7 +6372,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-11-05T18:22",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "far",
     "route": "36",
@@ -6597,7 +6399,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-11-02T16:23",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -6624,7 +6426,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-04T05:22",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "ok",
     "route": "155",
@@ -6651,7 +6453,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-10-27T08:46",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -6678,7 +6480,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-08T15:36",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -6705,7 +6507,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-03T00:53",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -6732,7 +6534,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-03T00:53",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -6759,7 +6561,7 @@
    ],
    "source": "사람인",
    "first_seen": "2026-12-16T00:35",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 동구 중앙대로 281",
     "auto": true,
@@ -6787,7 +6589,7 @@
     "수간호사"
    ],
    "first_seen": "2026-12-17T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "unknown",
     "route": "",
@@ -6814,7 +6616,7 @@
     "수간호사"
    ],
    "first_seen": "2026-12-15T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -6841,7 +6643,7 @@
     "수간호사"
    ],
    "first_seen": "2026-11-10T15:45",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 연제구 고분로 6",
     "auto": true,
@@ -6869,7 +6671,7 @@
     "수간호사"
    ],
    "first_seen": "2026-11-10T15:45",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "ok",
     "route": "115-1",
@@ -6897,7 +6699,7 @@
     "신장실"
    ],
    "first_seen": "2026-12-17T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "unknown",
     "route": "",
@@ -6925,7 +6727,7 @@
     "신장실"
    ],
    "first_seen": "2026-12-15T05:00",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "verdict": "no",
     "route": "",
@@ -6952,7 +6754,7 @@
     "간호부"
    ],
    "first_seen": "2026-10-23T03:56",
-   "last_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-24T05:00",
    "commute": {
     "address": "부산 남구 용호로232번길 25-14",
     "auto": true,
@@ -6962,6 +6764,433 @@
     "walk_min": null,
     "note": "자동 판정 · 가장 가까운 정류장(155번 동명대학교정문)까지 직선 1725m"
    }
+  },
+  {
+   "id": "55853834",
+   "company": "더탄탄병원",
+   "title": "일반병동 수간호사님 모십니다.(OS,NS)23병상(day 시간 근무)",
+   "location": "부산 사하구",
+   "career": "경력10년↑",
+   "education": "학력무관",
+   "type": "정규직",
+   "deadline": "01/15(금)",
+   "posted": "수정일 26/12/23",
+   "sector": "수간호사, 간호사, 전문병원",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55853834&view_type=search",
+   "keywords": [
+    "수간호사"
+   ],
+   "source": "사람인",
+   "first_seen": "2026-12-17T05:00",
+   "last_seen": "2026-12-23T10:34",
+   "commute": {
+    "verdict": "no",
+    "route": "",
+    "stop": "",
+    "walk_min": null,
+    "note": "이용 가능한 노선이 가지 않는 지역",
+    "address": ""
+   },
+   "gone": true
+  },
+  {
+   "id": "55890947",
+   "company": "이샘병원",
+   "title": "[이샘병원] 병동 간호조무사 채용(3교대)",
+   "location": "부산 부산진구",
+   "career": "경력1년↑",
+   "education": "학력무관",
+   "type": "정규직",
+   "deadline": "01/20(수)",
+   "posted": "수정일 26/12/21",
+   "sector": "인공신장실, 간호사, 책임간호사, 상담간호사, 간호조무사",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55890947&view_type=search",
+   "keywords": [
+    "인공신장실"
+   ],
+   "source": "사람인",
+   "first_seen": "2026-12-22T05:00",
+   "last_seen": "2026-12-23T10:34",
+   "commute": {
+    "address": "부산 부산진구 황령대로 12",
+    "auto": true,
+    "verdict": "ok2",
+    "route": "52",
+    "stop": "범내골역",
+    "walk_min": 2,
+    "note": "자동 판정 · 반여3동 정류장에서 52번, 범내골역 직선 108m"
+   },
+   "gone": true
+  },
+  {
+   "id": "55824048",
+   "company": "스마트나라요양병원",
+   "title": "스마트 나라 요양 병원 인공 신장실 간호사 구인",
+   "location": "부산 사상구",
+   "career": "경력1년↑",
+   "education": "초대졸↑",
+   "type": "정규직",
+   "deadline": "01/11(월)",
+   "posted": "등록일 26/12/12",
+   "sector": "간호사, 요양병원",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55824048&view_type=search",
+   "keywords": [
+    "인공신장실",
+    "신장실",
+    "투석",
+    "투석실"
+   ],
+   "source": "사람인",
+   "first_seen": "2026-12-12T19:22",
+   "last_seen": "2026-12-23T10:34",
+   "commute": {
+    "verdict": "no",
+    "route": "",
+    "stop": "",
+    "walk_min": null,
+    "note": "이용 가능한 노선이 가지 않는 지역",
+    "address": ""
+   },
+   "gone": true
+  },
+  {
+   "id": "55667555",
+   "company": "양산성모병원",
+   "title": "양산성모병원 인공신장실 간호사 구인(신규도 가능)",
+   "location": "경남 양산시",
+   "career": "경력1년↑",
+   "education": "초대졸↑",
+   "type": "정규직",
+   "deadline": "12/25(금)",
+   "posted": "수정일 26/11/30",
+   "sector": "간호사, 종합병원",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55667555&view_type=search",
+   "keywords": [
+    "인공신장실"
+   ],
+   "source": "사람인",
+   "first_seen": "2026-11-25T12:16",
+   "last_seen": "2026-12-23T10:34",
+   "commute": {
+    "verdict": "no",
+    "route": "",
+    "stop": "",
+    "walk_min": null,
+    "note": "이용 가능한 노선이 가지 않는 지역",
+    "address": ""
+   },
+   "gone": true
+  },
+  {
+   "id": "55821775",
+   "company": "심청이노인복지센터",
+   "title": "평거동 방문 요양보호사 모집 (긴급돌봄)",
+   "location": "경남 진주시",
+   "career": "경력무관",
+   "education": "학력무관",
+   "type": "프리랜서",
+   "deadline": "오늘마감",
+   "posted": "수정일 26/12/11",
+   "sector": "간병인, 복지시설",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55821775&view_type=search",
+   "keywords": [
+    "투석"
+   ],
+   "source": "사람인",
+   "first_seen": "2026-12-12T19:22",
+   "last_seen": "2026-12-23T10:34",
+   "commute": {
+    "verdict": "no",
+    "route": "",
+    "stop": "",
+    "walk_min": null,
+    "note": "이용 가능한 노선이 가지 않는 지역",
+    "address": ""
+   },
+   "gone": true
+  },
+  {
+   "id": "55891273",
+   "company": "바르게이어온치과의원",
+   "title": "바온치과 진료실 서브 모집합니다.",
+   "location": "부산 동구",
+   "career": "경력무관",
+   "education": "초대졸↑",
+   "type": "정규직",
+   "deadline": "01/20(수)",
+   "posted": "등록일 26/12/21",
+   "sector": "치과, 치과병원, 치과의원, 치과",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55891273&view_type=search",
+   "keywords": [
+    "간호과장"
+   ],
+   "source": "사람인",
+   "first_seen": "2026-12-22T05:00",
+   "last_seen": "2026-12-23T10:34",
+   "commute": {
+    "address": "부산 동구 초량로 35",
+    "auto": true,
+    "verdict": "ok2",
+    "route": "52",
+    "stop": "부산고교",
+    "walk_min": 3,
+    "note": "자동 판정 · 반여3동 정류장에서 52번, 부산고교 직선 193m"
+   },
+   "gone": true
+  },
+  {
+   "id": "55666339",
+   "company": "더편한류마마디의원",
+   "title": "[더편한류마마디의원] 병동 팀장 구인합니다",
+   "location": "경남 창원시 의창구",
+   "career": "경력",
+   "education": "학력무관",
+   "type": "정규직",
+   "deadline": "채용시",
+   "posted": "등록일 26/11/25",
+   "sector": "간호사, 간호조무사, 내과, 신경외과",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55666339&view_type=search",
+   "keywords": [
+    "간호과장"
+   ],
+   "source": "사람인",
+   "first_seen": "2026-11-25T12:16",
+   "last_seen": "2026-12-23T10:34",
+   "commute": {
+    "verdict": "no",
+    "route": "",
+    "stop": "",
+    "walk_min": null,
+    "note": "이용 가능한 노선이 가지 않는 지역",
+    "address": ""
+   },
+   "gone": true
+  },
+  {
+   "id": "55903457",
+   "company": "(의)호산나의료재단",
+   "title": "D Keep 간호사 모집합니다",
+   "location": "부산 사하구",
+   "career": "경력무관",
+   "education": "초대졸↑",
+   "type": "정규직",
+   "deadline": "01/21(목)",
+   "posted": "등록일 26/12/22",
+   "sector": "간호사, 요양병원, 노인병원",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55903457&view_type=search",
+   "keywords": [
+    "간호부"
+   ],
+   "source": "사람인",
+   "first_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-23T10:34",
+   "commute": {
+    "verdict": "no",
+    "route": "",
+    "stop": "",
+    "walk_min": null,
+    "note": "이용 가능한 노선이 가지 않는 지역",
+    "address": ""
+   },
+   "gone": true
+  },
+  {
+   "id": "55903451",
+   "company": "(의)호산나의료재단",
+   "title": "N Keep 간호사 모집합니다",
+   "location": "부산 사하구",
+   "career": "경력무관",
+   "education": "초대졸↑",
+   "type": "정규직",
+   "deadline": "01/21(목)",
+   "posted": "등록일 26/12/22",
+   "sector": "간호사, 요양병원, 노인병원",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55903451&view_type=search",
+   "keywords": [
+    "간호부"
+   ],
+   "source": "사람인",
+   "first_seen": "2026-12-23T10:34",
+   "last_seen": "2026-12-23T10:34",
+   "commute": {
+    "verdict": "no",
+    "route": "",
+    "stop": "",
+    "walk_min": null,
+    "note": "이용 가능한 노선이 가지 않는 지역",
+    "address": ""
+   },
+   "gone": true
+  },
+  {
+   "id": "55895515",
+   "company": "(의)센텀의료재단",
+   "title": "센텀종합병원 중앙공급실 경력직 간호조무사 모집",
+   "location": "부산 수영구",
+   "career": "신입·경력",
+   "education": "학력무관",
+   "type": "계약직",
+   "deadline": "02/19(금)",
+   "posted": "등록일 26/12/21",
+   "sector": "간호조무사, 전문병원",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55895515&view_type=search",
+   "keywords": [
+    "간호부"
+   ],
+   "source": "사람인",
+   "first_seen": "2026-12-22T05:00",
+   "last_seen": "2026-12-23T10:34",
+   "commute": {
+    "verdict": "ok",
+    "route": "155",
+    "stop": "수영교차로.수영역",
+    "walk_min": 3,
+    "note": "수영교차로 바로 옆",
+    "address": "수영구 광안동 수영로 677 (센텀종합병원)"
+   },
+   "gone": true
+  },
+  {
+   "id": "55895428",
+   "company": "길탑비뇨기과의원",
+   "title": "RN 간호사 직원 채용 합니다",
+   "location": "부산 동구",
+   "career": "경력무관",
+   "education": "고졸↑",
+   "type": "정규직·계약직",
+   "deadline": "01/20(수)",
+   "posted": "등록일 26/12/21",
+   "sector": "간호사, 마취간호사, 심사간호사, QPS간호사, 간호조무사",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55895428&view_type=search",
+   "keywords": [
+    "간호부"
+   ],
+   "source": "사람인",
+   "first_seen": "2026-12-22T05:00",
+   "last_seen": "2026-12-23T10:34",
+   "commute": {
+    "address": "부산 동구 중앙대로 205",
+    "auto": true,
+    "verdict": "ok2",
+    "route": "52",
+    "stop": "초량역3번출구",
+    "walk_min": 8,
+    "note": "자동 판정 · 반여3동 정류장에서 52번, 초량역3번출구 직선 468m"
+   },
+   "gone": true
+  },
+  {
+   "id": "55891434",
+   "company": "(의)건강한사람들의료재단",
+   "title": "병동 간호조무사 모집",
+   "location": "부산 연제구",
+   "career": "경력 2~15년",
+   "education": "고졸↑",
+   "type": "정규직",
+   "deadline": "01/20(수)",
+   "posted": "등록일 26/12/21",
+   "sector": "간호조무사, 요양병원",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55891434&view_type=search",
+   "keywords": [
+    "간호부"
+   ],
+   "source": "사람인",
+   "first_seen": "2026-12-22T05:00",
+   "last_seen": "2026-12-23T10:34",
+   "commute": {
+    "address": "부산 연제구 고분로 4",
+    "auto": true,
+    "verdict": "ok",
+    "route": "189-1",
+    "stop": "연산교차로",
+    "walk_min": 2,
+    "note": "자동 판정 · 가장 가까운 정류장 189-1번 연산교차로 직선 91m"
+   },
+   "gone": true
+  },
+  {
+   "id": "55852841",
+   "company": "(의)굿타임의료재단",
+   "title": "함께할 3교대 간호조무사 모집공고 [경력우대]",
+   "location": "부산 사하구",
+   "career": "경력1년↑",
+   "education": "고졸↑",
+   "type": "정규직",
+   "deadline": "01/15(금)",
+   "posted": "수정일 26/12/18",
+   "sector": "간호조무사, 전문병원",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55852841&view_type=search",
+   "keywords": [
+    "간호부"
+   ],
+   "source": "사람인",
+   "first_seen": "2026-12-17T05:00",
+   "last_seen": "2026-12-23T10:34",
+   "commute": {
+    "verdict": "no",
+    "route": "",
+    "stop": "",
+    "walk_min": null,
+    "note": "사하구는 4개 노선 미경유",
+    "address": "사하구"
+   },
+   "gone": true
+  },
+  {
+   "id": "55780555",
+   "company": "(의)인당의료재단 부민병원",
+   "title": "[부산]간호부 수술실 진료지원 간호사(PA) 모집 안내",
+   "location": "부산 북구",
+   "career": "경력무관",
+   "education": "초대졸↑",
+   "type": "정규직",
+   "deadline": "01/07(목)",
+   "posted": "등록일 26/12/08",
+   "sector": "종합병원, 업무보조, 종합병원",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55780555&view_type=search",
+   "keywords": [
+    "간호부"
+   ],
+   "source": "사람인",
+   "first_seen": "2026-12-08T15:36",
+   "last_seen": "2026-12-23T10:34",
+   "commute": {
+    "verdict": "no",
+    "route": "",
+    "stop": "",
+    "walk_min": null,
+    "note": "이용 가능한 노선이 가지 않는 지역",
+    "address": ""
+   },
+   "gone": true
+  },
+  {
+   "id": "55704121",
+   "company": "척바른의원",
+   "title": "[[높은일급+인센]] 간호조무사 정규직 채용 공고",
+   "location": "부산 해운대구",
+   "career": "경력2년↑",
+   "education": "고졸↑",
+   "type": "정규직",
+   "deadline": "12/30(수)",
+   "posted": "수정일 26/12/14",
+   "sector": "간호조무사, 병원·진료, 물리치료, 가정의학과",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55704121&view_type=search",
+   "keywords": [
+    "간호부"
+   ],
+   "source": "사람인",
+   "first_seen": "2026-12-01T18:10",
+   "last_seen": "2026-12-23T10:34",
+   "commute": {
+    "verdict": "unknown",
+    "route": "",
+    "stop": "",
+    "walk_min": null,
+    "note": "기관 위치 확인 필요",
+    "address": ""
+   },
+   "gone": true
   },
   {
    "id": "55856416",
@@ -8201,35 +8430,6 @@
    "gone": true
   },
   {
-   "id": "55650197",
-   "company": "(의)예성의료재단 베데스다복음병원",
-   "title": "투석실 근무 간호사 모집",
-   "location": "경남 양산시",
-   "career": "경력무관",
-   "education": "초대졸↑",
-   "type": "정규직",
-   "deadline": "12/23(수)",
-   "posted": "등록일 26/11/23",
-   "sector": "간호사, 종합병원",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55650197&view_type=search",
-   "keywords": [
-    "투석",
-    "투석실"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-11-24T13:31",
-   "last_seen": "2026-12-19T05:00",
-   "commute": {
-    "verdict": "no",
-    "route": "",
-    "stop": "",
-    "walk_min": null,
-    "note": "이용 가능한 노선이 가지 않는 지역",
-    "address": ""
-   },
-   "gone": true
-  },
-  {
    "id": "55797411",
    "company": "강남미의원",
    "title": "함께 일하실 간호조무사 선생님을 구인합니다.",
@@ -9310,840 +9510,9 @@
     "address": ""
    },
    "gone": true
-  },
-  {
-   "id": "55831103",
-   "company": "더탄탄병원",
-   "title": "일반병동 수간호사님 모십니다.(OS,NS)23병상(day 근무)",
-   "location": "부산 사하구",
-   "career": "경력10년↑",
-   "education": "학력무관",
-   "type": "정규직",
-   "deadline": "01/13(수)",
-   "posted": "등록일 26/12/14",
-   "sector": "수간호사, 간호사, 전문병원",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55831103&view_type=search",
-   "keywords": [
-    "수간호사"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-15T05:00",
-   "last_seen": "2026-12-16T05:00",
-   "commute": {
-    "verdict": "no",
-    "route": "",
-    "stop": "",
-    "walk_min": null,
-    "note": "이용 가능한 노선이 가지 않는 지역",
-    "address": ""
-   },
-   "gone": true
-  },
-  {
-   "id": "55785771",
-   "company": "수영구보건소",
-   "title": "2027년 수영구보건소 예방접종 기간제근로자 채용공고(간호사)",
-   "location": "부산 수영구",
-   "career": "경력무관",
-   "education": "초대졸↑",
-   "type": "기간제·계약직",
-   "deadline": "18시마감",
-   "posted": "등록일 26/12/08",
-   "sector": "수간호사, 간호사, 책임간호사, 심사간호사, 마취간호사",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55785771&view_type=search",
-   "keywords": [
-    "수간호사"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-09T13:28",
-   "last_seen": "2026-12-16T05:00",
-   "commute": {
-    "address": "부산 수영구 수영로 637-5",
-    "auto": true,
-    "verdict": "ok",
-    "route": "155",
-    "stop": "수영구보건소",
-    "walk_min": 0,
-    "note": "자동 판정 · 가장 가까운 정류장 155번 수영구보건소 직선 0m"
-   },
-   "gone": true
-  },
-  {
-   "id": "55776580",
-   "company": "이진치과의원",
-   "title": "[부산치과] 이진치과 경력직 진료실 팀원 채용",
-   "location": "부산 동구",
-   "career": "경력 3~6년",
-   "education": "학력무관",
-   "type": "정규직",
-   "deadline": "02/05(금)",
-   "posted": "등록일 26/12/07",
-   "sector": "수간호사, 간호사, 책임간호사, 마취간호사, 상담간호사",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55776580&view_type=search",
-   "keywords": [
-    "수간호사"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-08T15:36",
-   "last_seen": "2026-12-16T05:00",
-   "commute": {
-    "address": "부산 동구 진시장로 19",
-    "auto": true,
-    "verdict": "far",
-    "route": "52",
-    "stop": "부산진시장",
-    "walk_min": 12,
-    "transfer": true,
-    "note": "자동 판정 · 반여3동 정류장에서 52번 부산진시장 직선 699m"
-   },
-   "gone": true
-  },
-  {
-   "id": "55796211",
-   "company": "이샘병원",
-   "title": "[이샘병원] 병동 간호사/간호조무사 채용(N Keep / 3교대)",
-   "location": "부산 부산진구",
-   "career": "경력1년↑",
-   "education": "학력무관",
-   "type": "정규직",
-   "deadline": "01/08(금)",
-   "posted": "등록일 26/12/09",
-   "sector": "인공신장실, 간호사, 책임간호사, 상담간호사, 간호조무사",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55796211&view_type=search",
-   "keywords": [
-    "인공신장실"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-10T17:40",
-   "last_seen": "2026-12-16T05:00",
-   "commute": {
-    "address": "부산 부산진구 황령대로 12",
-    "auto": true,
-    "verdict": "ok2",
-    "route": "52",
-    "stop": "범내골역",
-    "walk_min": 2,
-    "note": "자동 판정 · 반여3동 정류장에서 52번, 범내골역 직선 108m"
-   },
-   "gone": true
-  },
-  {
-   "id": "55793826",
-   "company": "동남권원자력의학원",
-   "title": "2026년 제4차 직원채용 (간호직(외래특수간호과 인공신장실))",
-   "location": "부산 기장군",
-   "career": "경력무관",
-   "education": "학력무관",
-   "type": "계약직",
-   "deadline": "오늘마감",
-   "posted": "수정일 26/12/09",
-   "sector": "인공신장실, 간호사, 환자안내, 종합병원, 종합병원",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55793826&view_type=search",
-   "keywords": [
-    "인공신장실"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-09T13:28",
-   "last_seen": "2026-12-16T05:00",
-   "commute": {
-    "verdict": "no",
-    "route": "",
-    "stop": "",
-    "walk_min": null,
-    "note": "장안읍은 4개 노선 미경유",
-    "address": "기장군 장안읍 좌동길 40"
-   },
-   "gone": true
-  },
-  {
-   "id": "55772527",
-   "company": "(의)은성의료재단",
-   "title": "[좋은삼선병원] 인공신장실 간호사 모집",
-   "location": "부산 사상구",
-   "career": "경력2년↑",
-   "education": "초대졸↑",
-   "type": "정규직",
-   "deadline": "채용시",
-   "posted": "등록일 26/12/07",
-   "sector": "간호사, 종합병원",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55772527&view_type=search",
-   "keywords": [
-    "인공신장실",
-    "투석"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-08T15:36",
-   "last_seen": "2026-12-16T05:00",
-   "commute": {
-    "verdict": "no",
-    "route": "",
-    "stop": "",
-    "walk_min": null,
-    "note": "이용 가능한 노선이 가지 않는 지역",
-    "address": ""
-   },
-   "gone": true
-  },
-  {
-   "id": "55841587",
-   "company": "정원산업(주)",
-   "title": "27년 상반기 생산(범퍼조립) 정규직 채용",
-   "location": "울산 남구",
-   "career": "경력무관",
-   "education": "고졸↑",
-   "type": "정규직",
-   "deadline": "12/22(화)",
-   "posted": "등록일 26/12/15",
-   "sector": "자동차부품, 조립",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55841587&view_type=search",
-   "keywords": [
-    "투석병동"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-16T00:35",
-   "last_seen": "2026-12-16T05:00",
-   "commute": {
-    "verdict": "no",
-    "route": "",
-    "stop": "",
-    "walk_min": null,
-    "note": "이용 가능한 노선이 가지 않는 지역",
-    "address": ""
-   },
-   "gone": true
-  },
-  {
-   "id": "51438642",
-   "company": "(주)엘티엔터테인먼트",
-   "title": "제주 드림타워 복합리조트 [카지노&호텔] 대규모 신입 공채",
-   "location": "제주 제주시",
-   "career": "신입",
-   "education": "학력무관",
-   "type": "정규직·계약직",
-   "deadline": "12/31(목)",
-   "posted": "수정일 26/11/30",
-   "sector": "카지노, 레저, 고객안내, 카지노, 호텔",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=51438642&view_type=search",
-   "keywords": [
-    "투석병동"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-11T18:56",
-   "last_seen": "2026-12-16T05:00",
-   "commute": {
-    "verdict": "unknown",
-    "route": "",
-    "stop": "",
-    "walk_min": null,
-    "note": "기관 위치 확인 필요",
-    "address": ""
-   },
-   "gone": true
-  },
-  {
-   "id": "55817924",
-   "company": "동서식품(주)",
-   "title": "[정규직] 동서식품 커피포장설비 운전/유지보수직 채용",
-   "location": "인천 부평구",
-   "career": "경력무관",
-   "education": "초대졸↑",
-   "type": "정규직",
-   "deadline": "12/20(일)",
-   "posted": "수정일 26/12/11",
-   "sector": "식음료, 식품가공, 기계조작원, 단순생산직, 생산관리",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55817924&view_type=search",
-   "keywords": [
-    "투석병동"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-12T19:22",
-   "last_seen": "2026-12-16T05:00",
-   "commute": {
-    "address": "경남 양산시 물금읍 제방로 27-4",
-    "auto": true,
-    "verdict": "no",
-    "route": "",
-    "stop": "",
-    "walk_min": null,
-    "note": "자동 판정 · 가장 가까운 정류장(144번 까치공원)까지 직선 9298m"
-   },
-   "gone": true
-  },
-  {
-   "id": "55552101",
-   "company": "(주)클리오",
-   "title": "2026년도 하반기 신입(인턴) 및 경력사원 채용",
-   "location": "서울 성동구",
-   "career": "신입·경력",
-   "education": "학력무관",
-   "type": "정규직·계약직",
-   "deadline": "01/10(일)",
-   "posted": "수정일 26/12/07",
-   "sector": "화장품, 뷰티, 머신러닝, 모델링, ERP",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55552101&view_type=search",
-   "keywords": [
-    "투석병동"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-11T18:56",
-   "last_seen": "2026-12-16T05:00",
-   "commute": {
-    "address": "부산 강서구 대저로49번길 61-4",
-    "auto": true,
-    "verdict": "no",
-    "route": "",
-    "stop": "",
-    "walk_min": null,
-    "note": "자동 판정 · 가장 가까운 정류장(44번 부산진구생활문화센터)까지 직선 9091m"
-   },
-   "gone": true
-  },
-  {
-   "id": "55782123",
-   "company": "(주)유피케미칼",
-   "title": "(주)유피케미칼 각 부문별 신입/경력 사원 공개채용",
-   "location": "경기 평택시",
-   "career": "신입·경력",
-   "education": "대졸↑",
-   "type": "정규직",
-   "deadline": "12/18(금)",
-   "posted": "수정일 26/12/10",
-   "sector": "화학, 문서작성, 서류관리, 무역경리, 무역사무원",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55782123&view_type=search",
-   "keywords": [
-    "투석병동"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-11T18:56",
-   "last_seen": "2026-12-16T05:00",
-   "commute": {
-    "verdict": "unknown",
-    "route": "",
-    "stop": "",
-    "walk_min": null,
-    "note": "기관 위치 확인 필요",
-    "address": ""
-   },
-   "gone": true
-  },
-  {
-   "id": "55113294",
-   "company": "해커스교육그룹",
-   "title": "2026년 해커스 교육그룹 [신입/경력] 각 부문별 채용공고",
-   "location": "서울 서초구",
-   "career": "신입·경력",
-   "education": "학력무관",
-   "type": "정규직·계약직",
-   "deadline": "12/31(목)",
-   "posted": "수정일 26/12/10",
-   "sector": "어학원, 유학원, 백엔드/서버개발, 앱개발, 웹개발",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55113294&view_type=search",
-   "keywords": [
-    "투석병동"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-11T18:56",
-   "last_seen": "2026-12-16T05:00",
-   "commute": {
-    "verdict": "unknown",
-    "route": "",
-    "stop": "",
-    "walk_min": null,
-    "note": "기관 위치 확인 필요",
-    "address": ""
-   },
-   "gone": true
-  },
-  {
-   "id": "55717367",
-   "company": "(주)농심",
-   "title": "농심 정규직 생산 사원 모집",
-   "location": "부산 강서구",
-   "career": "경력무관",
-   "education": "고졸↑",
-   "type": "정규직",
-   "deadline": "12/31(목)",
-   "posted": "등록일 26/12/01",
-   "sector": "식품가공, 기계조작원, 단순생산직, 외관검사원, 제조가공",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55717367&view_type=search",
-   "keywords": [
-    "투석병동"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-11T18:56",
-   "last_seen": "2026-12-16T05:00",
-   "commute": {
-    "verdict": "no",
-    "route": "",
-    "stop": "",
-    "walk_min": null,
-    "note": "이용 가능한 노선이 가지 않는 지역",
-    "address": ""
-   },
-   "gone": true
-  },
-  {
-   "id": "55775079",
-   "company": "에어프로덕츠코리아(주)",
-   "title": "ASU Technician 평택, 4조2교대",
-   "location": "경기 평택시",
-   "career": "신입",
-   "education": "초대졸↑",
-   "type": "정규직",
-   "deadline": "12/21(월)",
-   "posted": "등록일 26/12/07",
-   "sector": "화학, 생산",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55775079&view_type=search",
-   "keywords": [
-    "투석병동"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-11T18:56",
-   "last_seen": "2026-12-16T05:00",
-   "commute": {
-    "address": "울산 남구 처용로487번길 83",
-    "auto": true,
-    "verdict": "no",
-    "route": "",
-    "stop": "",
-    "walk_min": null,
-    "note": "자동 판정 · 가장 가까운 정류장(36번 동해선일광역)까지 직선 26398m"
-   },
-   "gone": true
-  },
-  {
-   "id": "55774013",
-   "company": "(주)켐트로닉스",
-   "title": "㈜켐트로닉스 각 부문별 신입/경력직 채용",
-   "location": "경기 평택시",
-   "career": "신입·경력",
-   "education": "고졸↑",
-   "type": "정규직·계약직",
-   "deadline": "12/18(금)",
-   "posted": "수정일 26/12/15",
-   "sector": "전자, 석유화학, 화학, SE(시스템엔지니어), AI(인공지능)",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55774013&view_type=search",
-   "keywords": [
-    "투석병동"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-11T18:56",
-   "last_seen": "2026-12-16T05:00",
-   "commute": {
-    "verdict": "unknown",
-    "route": "",
-    "stop": "",
-    "walk_min": null,
-    "note": "기관 위치 확인 필요",
-    "address": ""
-   },
-   "gone": true
-  },
-  {
-   "id": "55810021",
-   "company": "동서식품(주)",
-   "title": "동서식품 창원공장 생산직 근무자 채용",
-   "location": "경남 창원시",
-   "career": "경력무관",
-   "education": "초대졸↑",
-   "type": "정규직",
-   "deadline": "12/20(일)",
-   "posted": "수정일 26/12/10",
-   "sector": "식음료, 단순생산직, 제조가공",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55810021&view_type=search",
-   "keywords": [
-    "투석병동"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-11T18:56",
-   "last_seen": "2026-12-16T05:00",
-   "commute": {
-    "verdict": "no",
-    "route": "",
-    "stop": "",
-    "walk_min": null,
-    "note": "이용 가능한 노선이 가지 않는 지역",
-    "address": ""
-   },
-   "gone": true
-  },
-  {
-   "id": "55703990",
-   "company": "극동건설(주)",
-   "title": "2026년 4분기 분야별 공개채용",
-   "location": "전국",
-   "career": "신입·경력",
-   "education": "초대졸↑",
-   "type": "정규직·계약직",
-   "deadline": "12/31(목)",
-   "posted": "수정일 26/12/02",
-   "sector": "건설회사, 건설현장, 건축, 데이터엔지니어, 백엔드/서버개발",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703990&view_type=search",
-   "keywords": [
-    "투석병동"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-12T19:22",
-   "last_seen": "2026-12-16T05:00",
-   "commute": {
-    "address": "부산 남구 수영로 295",
-    "auto": true,
-    "verdict": "ok",
-    "route": "155",
-    "stop": "경성대학교입구",
-    "walk_min": 3,
-    "note": "자동 판정 · 가장 가까운 정류장 155번 경성대학교입구 직선 146m"
-   },
-   "gone": true
-  },
-  {
-   "id": "55137080",
-   "company": "바이오플러스(주)",
-   "title": "바이오플러스㈜ 2026년 하반기 각 부문별 채용",
-   "location": "서울 송파구",
-   "career": "신입·경력",
-   "education": "학력무관",
-   "type": "정규직·계약직",
-   "deadline": "12/31(목)",
-   "posted": "수정일 26/12/15",
-   "sector": "바이오, 데이터분석가, 데이터엔지니어, 데이터라벨링, 데이터마이닝",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55137080&view_type=search",
-   "keywords": [
-    "투석병동"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-13T17:19",
-   "last_seen": "2026-12-16T05:00",
-   "commute": {
-    "verdict": "unknown",
-    "route": "",
-    "stop": "",
-    "walk_min": null,
-    "note": "기관 위치 확인 필요",
-    "address": ""
-   },
-   "gone": true
-  },
-  {
-   "id": "55744202",
-   "company": "(주)우진플라임",
-   "title": "㈜우진플라임 부문별 인재채용",
-   "location": "충북 보은군",
-   "career": "신입·경력",
-   "education": "학력무관",
-   "type": "정규직",
-   "deadline": "01/01(금)",
-   "posted": "수정일 26/12/03",
-   "sector": "기계, 기계설비, 기계설계, 게임개발, 데이터분석가",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55744202&view_type=search",
-   "keywords": [
-    "투석병동"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-11T18:56",
-   "last_seen": "2026-12-16T05:00",
-   "commute": {
-    "address": "부산 강서구 범방5로 145",
-    "auto": true,
-    "verdict": "no",
-    "route": "",
-    "stop": "",
-    "walk_min": null,
-    "note": "자동 판정 · 가장 가까운 정류장(44번 부산진구생활문화센터)까지 직선 13525m"
-   },
-   "gone": true
-  },
-  {
-   "id": "55796899",
-   "company": "농업회사법인농협에코아그로(주)",
-   "title": "2026년 하반기 정규직/계약직 채용",
-   "location": "대구 달성군",
-   "career": "경력무관",
-   "education": "학력무관",
-   "type": "정규직·계약직",
-   "deadline": "12/23(수)",
-   "posted": "수정일 26/12/10",
-   "sector": "제지, 전산회계, 더존, 기업회계, 법인세신고",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55796899&view_type=search",
-   "keywords": [
-    "투석병동"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-13T17:19",
-   "last_seen": "2026-12-16T05:00",
-   "commute": {
-    "verdict": "unknown",
-    "route": "",
-    "stop": "",
-    "walk_min": null,
-    "note": "기관 위치 확인 필요",
-    "address": ""
-   },
-   "gone": true
-  },
-  {
-   "id": "55797535",
-   "company": "제이씨케미칼(주)",
-   "title": "제이씨케미칼 온산공장 공정운전원(4조 2교대) 신입사원 채용",
-   "location": "울산 울주군",
-   "career": "신입",
-   "education": "초대졸↑",
-   "type": "정규직",
-   "deadline": "오늘마감",
-   "posted": "수정일 26/12/09",
-   "sector": "화공, 생산관리, 생산",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55797535&view_type=search",
-   "keywords": [
-    "투석병동"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-11T18:56",
-   "last_seen": "2026-12-16T05:00",
-   "commute": {
-    "verdict": "no",
-    "route": "",
-    "stop": "",
-    "walk_min": null,
-    "note": "이용 가능한 노선이 가지 않는 지역",
-    "address": ""
-   },
-   "gone": true
-  },
-  {
-   "id": "55841329",
-   "company": "(주)엔시스",
-   "title": "각 부문 신입 경력 채용",
-   "location": "경기 수원시 영통구",
-   "career": "신입·경력",
-   "education": "학력무관",
-   "type": "정규직",
-   "deadline": "12/27(일)",
-   "posted": "수정일 26/12/15",
-   "sector": "에너지, 앱개발, 펌웨어, H/W, MCU",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55841329&view_type=search",
-   "keywords": [
-    "투석병동"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-16T00:35",
-   "last_seen": "2026-12-16T05:00",
-   "commute": {
-    "address": "부산 북구 만덕1로104번가길 24",
-    "auto": true,
-    "verdict": "no",
-    "route": "",
-    "stop": "",
-    "walk_min": null,
-    "note": "자동 판정 · 가장 가까운 정류장(44번 사직1동행정복지센터)까지 직선 3710m"
-   },
-   "gone": true
-  },
-  {
-   "id": "55730272",
-   "company": "태형리싸이클링(주)",
-   "title": "태형리싸이클링(주) 각 사업소 신입 및 경력사원 모집",
-   "location": "경북 김천시",
-   "career": "경력무관",
-   "education": "학력무관",
-   "type": "정규직",
-   "deadline": "12/28(월)",
-   "posted": "수정일 26/12/08",
-   "sector": "기타제조업, 유지보수, 정보보안, 감사, 더존",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55730272&view_type=search",
-   "keywords": [
-    "투석병동"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-11T18:56",
-   "last_seen": "2026-12-16T05:00",
-   "commute": {
-    "verdict": "no",
-    "route": "",
-    "stop": "",
-    "walk_min": null,
-    "note": "이용 가능한 노선이 가지 않는 지역",
-    "address": ""
-   },
-   "gone": true
-  },
-  {
-   "id": "55732482",
-   "company": "(주)라바웨이브",
-   "title": "[주 4일 근무] 26년 하반기 대규모 공개채용",
-   "location": "서울 강동구",
-   "career": "신입·경력",
-   "education": "학력무관",
-   "type": "정규직",
-   "deadline": "12/31(목)",
-   "posted": "수정일 26/12/09",
-   "sector": "보안, 정보보안, 더존, 계산서발행, 기업회계",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732482&view_type=search",
-   "keywords": [
-    "투석병동"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-15T05:00",
-   "last_seen": "2026-12-16T05:00",
-   "commute": {
-    "verdict": "unknown",
-    "route": "",
-    "stop": "",
-    "walk_min": null,
-    "note": "기관 위치 확인 필요",
-    "address": ""
-   },
-   "gone": true
-  },
-  {
-   "id": "55722429",
-   "company": "발카코리아(주)",
-   "title": "[평택] 반도체설비 부품 생산직 사원 모집(정규직)",
-   "location": "경기 평택시",
-   "career": "경력무관",
-   "education": "학력무관",
-   "type": "정규직",
-   "deadline": "01/30(토)",
-   "posted": "등록일 26/12/01",
-   "sector": "반도체, 디스플레이, 단순생산직, 제조가공, 실링",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55722429&view_type=search",
-   "keywords": [
-    "투석병동"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-14T05:00",
-   "last_seen": "2026-12-16T05:00",
-   "commute": {
-    "verdict": "unknown",
-    "route": "",
-    "stop": "",
-    "walk_min": null,
-    "note": "기관 위치 확인 필요",
-    "address": ""
-   },
-   "gone": true
-  },
-  {
-   "id": "55816575",
-   "company": "바르게이어온치과의원",
-   "title": "바온치과 진료실 서브 모집합니다.",
-   "location": "부산 동구",
-   "career": "경력무관",
-   "education": "초대졸↑",
-   "type": "정규직",
-   "deadline": "01/10(일)",
-   "posted": "등록일 26/12/11",
-   "sector": "치과, 치과병원, 치과의원, 치과",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55816575&view_type=search",
-   "keywords": [
-    "간호과장"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-11T18:56",
-   "last_seen": "2026-12-16T05:00",
-   "commute": {
-    "address": "부산 동구 초량로 35",
-    "auto": true,
-    "verdict": "ok2",
-    "route": "52",
-    "stop": "부산고교",
-    "walk_min": 3,
-    "note": "자동 판정 · 반여3동 정류장에서 52번, 부산고교 직선 193m"
-   },
-   "gone": true
-  },
-  {
-   "id": "55741744",
-   "company": "의료법인 신화성의료재단 장유요양병원",
-   "title": "장유요양병원 간호조무사 모집[김해/장유]",
-   "location": "경남 김해시",
-   "career": "경력무관",
-   "education": "학력무관",
-   "type": "정규직",
-   "deadline": "01/02(토)",
-   "posted": "등록일 26/12/03",
-   "sector": "간호조무사, 요양병원",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55741744&view_type=search",
-   "keywords": [
-    "간호부"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-04T05:22",
-   "last_seen": "2026-12-16T05:00",
-   "commute": {
-    "verdict": "no",
-    "route": "",
-    "stop": "",
-    "walk_min": null,
-    "note": "이용 가능한 노선이 가지 않는 지역",
-    "address": ""
-   },
-   "gone": true
-  },
-  {
-   "id": "55653329",
-   "company": "(주)두원전자",
-   "title": "각 부문별 신입 및 경력모집",
-   "location": "충남 아산시",
-   "career": "신입·경력",
-   "education": "초대졸↑",
-   "type": "정규직",
-   "deadline": "01/31(일)",
-   "posted": "수정일 26/11/24",
-   "sector": "자동차부품, 기술지원, 보안컨설팅, 유지보수, 정보보안",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55653329&view_type=search",
-   "keywords": [
-    "투석병동"
-   ],
-   "source": "사람인",
-   "first_seen": "2026-12-14T05:00",
-   "last_seen": "2026-12-16T00:35",
-   "commute": {
-    "verdict": "unknown",
-    "route": "",
-    "stop": "",
-    "walk_min": null,
-    "note": "기관 위치 확인 필요",
-    "address": ""
-   },
-   "gone": true
-  },
-  {
-   "id": "nj1233028",
-   "company": "장덕한방병원",
-   "title": "진주장덕한방병원 2병동 간호과장(암 면역센터) 채...",
-   "location": "경남 진주시",
-   "career": "월 350~350만원",
-   "education": "",
-   "type": "월 350~350만원",
-   "deadline": "",
-   "posted": "0년전 등록",
-   "sector": "간호사 > 월 350~350만원",
-   "url": "https://www.nursejob.co.kr/recruit/recruit_view.php?r_idx=1233028",
-   "source": "널스잡",
-   "keywords": [
-    "간호과장"
-   ],
-   "first_seen": "2026-11-14T00:11",
-   "last_seen": "2026-12-16T00:35",
-   "commute": {
-    "verdict": "no",
-    "route": "",
-    "stop": "",
-    "walk_min": null,
-    "note": "이용 가능한 노선이 가지 않는 지역",
-    "address": ""
-   },
-   "gone": true
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-20T02:21",
-   "total": 232,
-   "new": 0,
-   "saramin": 232,
-   "nursejob": 0
-  },
   {
    "at": "2026-11-20T02:38",
    "total": 232,
@@ -11536,9 +10905,16 @@
    "new": 22,
    "saramin": 246,
    "nursejob": 7
+  },
+  {
+   "at": "2026-12-24T05:00",
+   "total": 246,
+   "new": 15,
+   "saramin": 239,
+   "nursejob": 7
   }
  ],
- "updated": "2026-12-23T10:34",
+ "updated": "2026-12-24T05:00",
  "search": {
   "keywords": [
    "수간호사",
